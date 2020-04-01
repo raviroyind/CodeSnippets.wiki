@@ -1,16 +1,16 @@
-`using System;
-using System.IO;
-using System.Data;
-using System.Linq;
-using System.Collections;
-using System.Collections.Generic;
-using Microsoft.Extensions.Logging;
-using System.Text.RegularExpressions;
-using DocumentFormat.OpenXml.Packaging;
-using DocumentFormat.OpenXml.Spreadsheet;
+        `using System;
+         using System.IO;
+         using System.Data;
+         using System.Linq;
+         using System.Collections;
+         using System.Collections.Generic;
+         using Microsoft.Extensions.Logging;
+         using System.Text.RegularExpressions;
+         using DocumentFormat.OpenXml.Packaging;
+         using DocumentFormat.OpenXml.Spreadsheet;
 
-namespace Excel.Integrations
-{
+       namespace Excel.Integrations
+    {
     public class ImportService
     {
 
@@ -446,10 +446,9 @@ namespace Excel.Integrations
 
         public static string[] FilterBlanks(string[] columns)
         {
-            var result = columns.Select(x => x.Replace("'", "").Replace(",", "").Replace("\"", "")).Where(x => !string.IsNullOrEmpty(x)).ToArray();
+            var result = columns.Select(x => x.Replace("'", "").Replace(",", "").Replace("\"", "")).Where(x => 
+            !string.IsNullOrEmpty(x)).ToArray();
             return result;
         }
-    }
-}
-
-`
+      }
+   }`
